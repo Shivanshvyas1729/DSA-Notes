@@ -4,6 +4,40 @@
 
 <img width="790" height="388" alt="image" src="https://github.com/user-attachments/assets/ad7bcf9d-1973-430e-895a-e7937607926b" />
 
+
+def maxArea(height: list[int]) -> int:
+  max_water = 0
+  n = len(height)
+
+  for i in range(n):
+    for j in range(i + 1, n):
+      width = j - i
+      h = min(height[i], height[j])
+      max_water = max(max_water, width * h)
+
+  return max_water
+
+
+and 
+
+
+def maxArea(height: list[int]) -> int:
+  left, right = 0, len(height) - 1
+  max_water = 0
+
+  while left < right:
+    width = right - left
+    h = min(height[left], height[right])
+    max_water = max(max_water, width * h)
+
+    if height[left] < height[right]:
+      left += 1
+    else:
+      right -= 1
+
+  return max_water
+
+
 ## Step 1: Understanding how we calculate the water between two lines
 
 Imagine we pick any two lines from the array. The amount of water they can hold depends on two things:
