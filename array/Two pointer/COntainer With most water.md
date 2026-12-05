@@ -1,6 +1,9 @@
 # Container With Most Water
 <img width="596" height="640" alt="image" src="https://github.com/user-attachments/assets/4e93dbeb-5455-4e12-976f-63ec92ec661f" />
 
+
+<img width="790" height="388" alt="image" src="https://github.com/user-attachments/assets/ad7bcf9d-1973-430e-895a-e7937607926b" />
+
 ## Step 1: Understanding how we calculate the water between two lines
 
 Imagine we pick any two lines from the array. The amount of water they can hold depends on two things:
