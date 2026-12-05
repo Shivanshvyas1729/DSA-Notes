@@ -4,7 +4,7 @@
 
 <img width="790" height="388" alt="image" src="https://github.com/user-attachments/assets/ad7bcf9d-1973-430e-895a-e7937607926b" />
 
-
+```python
 def maxArea(height: list[int]) -> int:
   max_water = 0
   n = len(height)
@@ -16,11 +16,11 @@ def maxArea(height: list[int]) -> int:
       max_water = max(max_water, width * h)
 
   return max_water
-
+```
 
 and 
 
-
+```python
 def maxArea(height: list[int]) -> int:
   left, right = 0, len(height) - 1
   max_water = 0
@@ -36,7 +36,7 @@ def maxArea(height: list[int]) -> int:
       right -= 1
 
   return max_water
-
+```
 
 ## Step 1: Understanding how we calculate the water between two lines
 
