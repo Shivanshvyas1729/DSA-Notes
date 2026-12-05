@@ -1,4 +1,5 @@
 # Container With Most Water
+<img width="596" height="640" alt="image" src="https://github.com/user-attachments/assets/4e93dbeb-5455-4e12-976f-63ec92ec661f" />
 
 ## Step 1: Understanding how we calculate the water between two lines
 
